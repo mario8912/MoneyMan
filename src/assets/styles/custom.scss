@@ -1,10 +1,30 @@
-$primary: #87401d; // Naranja cobrizo
-$secondary: #657187; // Gris azulado
-$success: #caffd0; // Verde menta
-$danger: #f7567c; // Rosa rojizo
-$warning: #eec66a; // Amarillo cálido
-$info: #b4a0e5; // Lavanda
-$light: #f3f4f8; // Blanco grisáceo
-$dark: #141a2d; // Azul noche
+// COLORES PRINCIPALES
+$primary: #0905fa; // Azul eléctrico
+$secondary: #2f314b; // Gris azulado oscuro
 
+// COLORES DE ESTADO
+$success: #279477; // Verde esmeralda
+$danger: #d94b60; // Rojo frambuesa
+$warning: #e8ad52; // Ámbar cálido
+$info: #8587df; // Lavanda azulada
+
+// COLORES NEUTROS
+$light: #cdcef4; // Lavanda claro
+$dark: #21071f; // Ciruela oscuro
+
+// COLORES ADICIONALES
+$accent: #a03402; // Cobre
+$surface: #f5f5fc; // Blanco lavanda
+
+// ESTILOS GENERALES
+$body-bg: $surface;
+$body-color: $secondary;
+
+// BOOTSTRAP
 @import 'bootstrap/scss/bootstrap';
+
+// VARIABLES PERSONALIZADAS
+:root {
+  --app-accent: #{$accent};
+  --app-surface: #{$surface};
+}
